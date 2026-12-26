@@ -1,0 +1,57 @@
+*{box-sizing:border-box}
+body{--ink:#332d25;--paper:#f7f5ef;--soft:#706755;--line:#d8d2c5;--accent:#88632f;--highlight:#ebe4d5;--radius:3px;--title:"Songti SC","Noto Serif CJK SC",serif;margin:auto;background:var(--paper);color:var(--ink);max-width:1440px;padding:0 clamp(22px,5vw,88px);font:16px/1.55 "Helvetica Neue",Arial,"PingFang SC",sans-serif}
+body.pocket{--ink:#171725;--paper:#fafafe;--soft:#57586b;--line:#dbdbe8;--accent:#5941e3;--highlight:#eae7ff;--radius:15px;--title:Arial,"PingFang SC",sans-serif}
+header,footer,.heading,.caption,.aside-head,.identity{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:22px 0;font-size:14px}
+header{border-bottom:1px solid var(--line)}
+.identity{font:bold 13px/1.2 Arial,sans-serif;letter-spacing:2.5px}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+.heading{align-items:baseline;margin:clamp(24px,3.4vw,52px) 0 26px;flex-wrap:wrap}
+h1,h2,p{margin:0}
+h1{font:600 clamp(40px,4.8vw,76px)/1.12 var(--title);letter-spacing:.08em}
+.pocket h1{letter-spacing:-.066em;font-weight:750}
+em{color:var(--accent);font-style:normal}
+.heading p{font-size:15px;color:var(--soft)}
+i{display:inline-block;margin:0 8px;vertical-align:middle;height:1px;width:30px;background:var(--accent)}
+.screen{display:grid;grid-template-columns:minmax(0,1fr) clamp(273px,24%,320px);gap:clamp(24px,3.2vw,48px)}
+.frame{position:relative;overflow:hidden;aspect-ratio:16/9;background:#1d1c1b;border-radius:var(--radius)}
+video{display:block;width:100%;height:100%;object-fit:contain}
+button{font:inherit;cursor:pointer;border:0;background:none;padding:0;color:inherit}
+#play{position:absolute;inset:0;margin:auto;width:clamp(56px,6vw,82px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:var(--paper);box-shadow:0 2px 18px #0002;color:var(--ink)}
+#play:hover{color:var(--accent);transform:scale(1.05)}
+#play[hidden]{display:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.caption{padding:14px 0;font-size:14px}
+small,footer{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--soft)}
+.aside-head{padding:2px 0 15px;border-bottom:1px solid var(--line)}
+.aside-head small{letter-spacing:1.5px}
+h2{font:600 21px/1.35 var(--title)}
+aside button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:clamp(11px,1.1vw,16px) 6px;border-bottom:1px solid var(--line);font-size:15px}
+aside button img{display:block;width:29%;aspect-ratio:16/10;object-fit:cover;border-radius:calc(var(--radius)*.52)}
+aside button small{margin-left:auto}
+aside button[aria-current=true]{background:var(--highlight);color:var(--accent)}
+aside button:hover{background:var(--highlight)}
+.pocket aside button{border:none;border-radius:var(--radius);margin:7px 0;padding:12px 10px;font-weight:600}
+.pocket aside button img{width:33%}
+.pocket aside small{display:block;font:12px/1.4 Arial,sans-serif;margin:4px 0 0}
+section{margin:34px 0;padding:26px 0 0;display:flex;gap:32px;border-top:1px solid var(--line);align-items:baseline}
+section h2{white-space:nowrap}
+section p{max-width:46em;color:var(--soft);line-height:1.85;font-size:15px}
+footer{border-top:1px solid var(--line)}
+@media(max-width:920px){
+ .screen{grid-template-columns:1fr;gap:18px}
+ .heading{display:block;margin:25px 0 20px}
+ .heading p{font-size:14px;margin-top:10px}
+ h1{font-size:clamp(32px,8.5vw,56px)}
+ .identity{letter-spacing:1.5px;font-size:11px}
+ header{font-size:12px;padding:16px 0}
+ aside button img,.pocket aside button img{width:88px}
+ aside button{padding:9px 6px}
+ .pocket aside button{padding:9px 8px;margin:3px 0}
+ section{display:block;margin:24px 0}
+ section p{margin-top:10px}
+ .aside-head{padding-bottom:10px}
+ h2{font-size:18px}
+ .caption{font-size:13px}
+ .caption small{font-size:11px}
+}
