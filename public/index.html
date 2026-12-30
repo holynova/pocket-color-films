@@ -2,34 +2,108 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pocket Color Films · 产品概念片</title>
-<meta name="description" content="四支 18 秒产品概念片。透明掌机、两种光线下的机械键盘，以及逐层展开的 Mac mini。">
-<meta property="og:title" content="Pocket Color Films">
-<meta property="og:image" content="https://pocket-color-films.xiaosang.cc/clear.jpg">
+<title>Pocket Color Films · 产品与机械概念片</title>
+<meta name="description" content="十支三维写实产品与机械概念短片：包含四支 18 秒 Pocket Color 经典片，以及六支 20 秒《INSIDE · 万物之内》机械拆解短片合集。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pocket Color Films · v4.0.0">
+<meta property="og:description" content="十支三维产品与机械概念短片，含《INSIDE · 万物之内》六部连播合集。">
+<meta property="og:url" content="https://pocket-color-films.xiaosang.cc/">
+<meta property="og:image" content="https://pocket-color-films.xiaosang.cc/watch.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://pocket-color-films.xiaosang.cc/">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="film.css">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="e01c9f78-4607-4e60-b01c-77c8190b12b4" data-domains="pocket-color-films.xiaosang.cc" data-exclude-search="true" data-exclude-hash="true"></script>
 <script defer src="player.js"></script>
 </head><body class="pocket">
-<header><div class="identity"><img src="icon.svg" alt="" width="30" height="30">POCKET COLOR</div><a href="https://xiaosang.cc/">小桑作品集 ↗</a></header>
+<header>
+  <div class="identity"><img src="icon.svg" alt="Pocket Color Films" width="30" height="30">POCKET COLOR</div>
+  <nav class="header-links">
+    <a href="#catalog">全部影片</a>
+    <a href="https://xiaosang.cc/">小桑作品集 ↗</a>
+  </nav>
+</header>
 <main>
-<div class="heading"><h1>Pocket Color <em>Films</em></h1><p>掌机、键盘与迷你主机的四支概念短片</p></div>
-<div class="screen">
-<div class="stage">
-<div class="frame">
-<video preload="none" controls playsinline poster="clear.jpg" src="videos/clear.mp4" aria-label="Pocket Color Films"></video>
-<button id="play" aria-label="播放影片" hidden><svg width="26" height="28" viewBox="0 0 26 28"><path fill="currentColor" d="M5 2L25 14L5 26Z"/></svg></button>
-</div>
-<div class="caption"><span id="title" aria-live="polite">透明掌机</span><small>00:18　/　24 FPS</small></div>
-</div>
-<aside><div class="aside-head"><h2>选片</h2><small>01 — 04</small></div><button data-film="clear"><img src="clear.jpg" alt=""><span>透明掌机<small>Game Boy Color · Clear</small></span></button>
-<button data-film="switch"><img src="switch.jpg" alt=""><span>机械键盘 · 初版<small>Key 65 · Color Switch</small></span></button>
-<button data-film="studio"><img src="studio.jpg" alt=""><span>机械键盘 · 棚拍版<small>Key 65 · Studio</small></span></button>
-<button data-film="mini"><img src="mini.jpg" alt=""><span>迷你主机<small>Mac mini · M6 概念片</small></span></button>
-</aside>
-</div>
-<section><h2>关于这组短片</h2><p>同一把键盘拍了两次。初版用浅色背景突出彩色轴体，棚拍版保留了原来的声音，把灯光移到键帽边缘。四支作品均为独立创作的概念片，画面中的产品和参数仅作创意演示。</p></section>
+  <div class="heading">
+    <h1>Pocket Color <em>Films</em></h1>
+    <p>十支产品与机械结构概念短片 · 含《INSIDE 万物之内》六部合集</p>
+  </div>
+  <div class="screen">
+    <div class="stage">
+      <div class="frame">
+        <video preload="none" controls playsinline poster="watch.jpg" src="videos/watch.mp4" aria-label="机械腕表"></video>
+        <button id="play" aria-label="播放影片" hidden><svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path fill="currentColor" d="M5 2L25 14L5 26Z"/></svg></button>
+      </div>
+      <div class="caption">
+        <div class="caption-title">
+          <span id="title" aria-live="polite">机械腕表</span>
+          <small id="meta">INSIDE 01 · Watch</small>
+        </div>
+        <small id="duration">00:20　/　24 FPS</small>
+      </div>
+      <div class="stage-controls">
+        <div class="nav-btns">
+          <button id="prev" type="button" aria-label="上一支">← 上一支</button>
+          <button id="next" type="button" aria-label="下一支">下一支 →</button>
+        </div>
+        <button id="play-inside" type="button" aria-pressed="false">▶ 连播 INSIDE 合集 · 02:00</button>
+      </div>
+    </div>
+    <aside aria-label="选片列表">
+      <div class="aside-head">
+        <h2>选片</h2>
+        <div class="tabs" role="tablist" aria-label="系列切换">
+          <button type="button" role="tab" data-tab="inside" aria-selected="true">INSIDE · 6</button>
+          <button type="button" role="tab" data-tab="classic" aria-selected="false">经典 · 4</button>
+        </div>
+      </div>
+      <div class="list" data-panel="inside">
+        <button type="button" data-film="watch" data-series="inside" data-title="机械腕表" data-sub="INSIDE 01 · Watch" data-dur="00:20"><img src="watch.jpg" alt="机械腕表封面"><span>机械腕表<small>INSIDE 01 · Watch</small></span></button>
+        <button type="button" data-film="lens" data-series="inside" data-title="定焦镜头" data-sub="INSIDE 02 · Lens" data-dur="00:20"><img src="lens.jpg" alt="定焦镜头封面"><span>定焦镜头<small>INSIDE 02 · Lens</small></span></button>
+        <button type="button" data-film="cassette" data-series="inside" data-title="磁带随身听" data-sub="INSIDE 04 · Cassette" data-dur="00:20"><img src="cassette.jpg" alt="磁带随身听封面"><span>磁带随身听<small>INSIDE 04 · Cassette</small></span></button>
+        <button type="button" data-film="rotary" data-series="inside" data-title="转子发动机" data-sub="INSIDE 06 · Rotary" data-dur="00:20"><img src="rotary.jpg" alt="转子发动机封面"><span>转子发动机<small>INSIDE 06 · Rotary</small></span></button>
+        <button type="button" data-film="typewriter" data-series="inside" data-title="机械打字机" data-sub="INSIDE 07 · Typewriter" data-dur="00:20"><img src="typewriter.jpg" alt="机械打字机封面"><span>机械打字机<small>INSIDE 07 · Typewriter</small></span></button>
+        <button type="button" data-film="musicbox" data-series="inside" data-title="机械八音盒" data-sub="INSIDE 08 · Music Box" data-dur="00:20"><img src="musicbox.jpg" alt="机械八音盒封面"><span>机械八音盒<small>INSIDE 08 · Music Box</small></span></button>
+      </div>
+      <div class="list" data-panel="classic" hidden>
+        <button type="button" data-film="clear" data-series="classic" data-title="透明掌机" data-sub="Game Boy Color · Clear" data-dur="00:18"><img src="clear.jpg" alt="透明掌机封面"><span>透明掌机<small>Game Boy Color · Clear</small></span></button>
+        <button type="button" data-film="switch" data-series="classic" data-title="机械键盘 · 初版" data-sub="Key 65 · Color Switch" data-dur="00:18"><img src="switch.jpg" alt="机械键盘初版封面"><span>机械键盘 · 初版<small>Key 65 · Color Switch</small></span></button>
+        <button type="button" data-film="studio" data-series="classic" data-title="机械键盘 · 棚拍版" data-sub="Key 65 · Studio" data-dur="00:18"><img src="studio.jpg" alt="机械键盘棚拍版封面"><span>机械键盘 · 棚拍版<small>Key 65 · Studio</small></span></button>
+        <button type="button" data-film="mini" data-series="classic" data-title="迷你主机" data-sub="Mac mini · M6 概念片" data-dur="00:18"><img src="mini.jpg" alt="迷你主机封面"><span>迷你主机<small>Mac mini · M6 概念片</small></span></button>
+      </div>
+    </aside>
+  </div>
+
+  <section id="catalog" class="catalog" aria-label="全部十支短片">
+    <div class="catalog-head">
+      <h2>INSIDE · 万物之内</h2>
+      <small>06 FILMS · 20s EACH · 24 FPS</small>
+    </div>
+    <div class="grid grid-3">
+      <button type="button" class="card" data-film="watch"><img src="watch.jpg" alt="机械腕表" loading="lazy"><div class="card-info"><strong>机械腕表</strong><small>01 · 00:20</small></div><span>玫瑰金表壳、齿轮传动、游丝摆动</span></button>
+      <button type="button" class="card" data-film="lens"><img src="lens.jpg" alt="定焦镜头" loading="lazy"><div class="card-info"><strong>定焦镜头</strong><small>02 · 00:20</small></div><span>彩色镀膜、镜片分离、九片光圈开合</span></button>
+      <button type="button" class="card" data-film="cassette"><img src="cassette.jpg" alt="磁带随身听" loading="lazy"><div class="card-info"><strong>磁带随身听</strong><small>04 · 00:20</small></div><span>磁带入仓、播放键下压、卷盘旋转</span></button>
+      <button type="button" class="card" data-film="rotary"><img src="rotary.jpg" alt="转子发动机" loading="lazy"><div class="card-info"><strong>转子发动机</strong><small>06 · 00:20</small></div><span>缸体拆解、偏心轴、三角转子运转</span></button>
+      <button type="button" class="card" data-film="typewriter"><img src="typewriter.jpg" alt="机械打字机" loading="lazy"><div class="card-info"><strong>机械打字机</strong><small>07 · 00:20</small></div><span>连杆传动、字锤敲击、逐字打出 INSIDE</span></button>
+      <button type="button" class="card" data-film="musicbox"><img src="musicbox.jpg" alt="机械八音盒" loading="lazy"><div class="card-info"><strong>机械八音盒</strong><small>08 · 00:20</small></div><span>胡桃木盒开启、黄铜滚筒、音梳拨动</span></button>
+    </div>
+
+    <div class="catalog-head catalog-head-spaced">
+      <h2>Pocket Color · 经典概念片</h2>
+      <small>04 FILMS · 18s EACH · 24 FPS</small>
+    </div>
+    <div class="grid grid-4">
+      <button type="button" class="card" data-film="clear"><img src="clear.jpg" alt="透明掌机" loading="lazy"><div class="card-info"><strong>透明掌机</strong><small>01 · 00:18</small></div><span>Game Boy Color · Clear</span></button>
+      <button type="button" class="card" data-film="switch"><img src="switch.jpg" alt="机械键盘初版" loading="lazy"><div class="card-info"><strong>机械键盘 · 初版</strong><small>02 · 00:18</small></div><span>Key 65 · Color Switch</span></button>
+      <button type="button" class="card" data-film="studio"><img src="studio.jpg" alt="机械键盘棚拍版" loading="lazy"><div class="card-info"><strong>机械键盘 · 棚拍版</strong><small>03 · 00:18</small></div><span>Key 65 · Studio</span></button>
+      <button type="button" class="card" data-film="mini"><img src="mini.jpg" alt="迷你主机" loading="lazy"><div class="card-info"><strong>迷你主机</strong><small>04 · 00:18</small></div><span>Mac mini · M6 概念片</span></button>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>关于这组短片</h2>
+    <p>全站收录十支独立三维建模渲染的 1080p / 24 FPS 概念短片，均配原创配乐与拟音。v4.0.0 新增《INSIDE · 万物之内》六部 20 秒机械拆解短片，点击「连播 INSIDE 合集」可无损顺序播放完整两分钟。画面中的品牌、内部结构与参数仅作创意演示，与相关品牌无隶属关系。</p>
+  </section>
 </main>
-<footer><span>Pocket Color Films　v3.0.0</span><a href="https://github.com/holynova/pocket-color-films">GitHub ↗</a></footer>
+<footer><span>Pocket Color Films　v4.0.0</span><a href="https://github.com/holynova/pocket-color-films">GitHub ↗</a></footer>
 </body></html>
